@@ -1,1 +1,9 @@
-./node_modules
+# Dependency directories (প্যাকেজ ফোল্ডার)
+node_modules/
+
+# Design or drawing files (ডিজাইন ফাইল)
+*.excalidraw
+
+# System or environment files (ঐচ্ছিক, লিনাক্স/ম্যাকের জন্য ভালো)
+.DS_Store
+Thumbs.db
