@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/fontawesome-free-7.2.0-web/all.min.css" />
+    <link rel="stylesheet" href="./output.css" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Smart Invoice</title>
+  </head>
+
+  <body>
+    <header class="p-8 bg-amber-500 text-2xl text-center w-full">Smart Invoice System</header>
+    <main class="w-full p-4 bg-gray-700 flex items-center justify-center">
+
+      <form action="POST" class="p-16 w-[70%]">
+        <div
+          class="w-[95%] m-5 p-5 bg-white rounded-lg font-nono flex flex-row items-center justify-between"
+        >
+          <label for="invoiceNumber">Invoice Number</label>
+          <input type="text" id="autoInvoiceNumber" readonly /> <br />
+          <i class="fa-solid fa-receipt"></i>
+        </div>
+        <fieldset class="border border-gray-500 p-4 rounded-lg mb-6">
+          <legend class="text-white font-semibold px-2">Sender Info:</legend>
+          <div
+            class="w-[95%] m-5 p-5 bg-white rounded-lg font-nono flex flex-row items-center justify-between"
+          >
+            <label for="companyName">Company Name:</label>
+            <input type="text" id="companyName" readonly /> <br />
+            <i class="fa-solid fa-building"></i>
+          </div>
+          <div
+            class="w-[95%] m-5 p-5 bg-white rounded-lg font-nono flex flex-row items-center justify-between"
+          >
+            <label for="userName">User Name:</label>
+            <input type="text" id="userName" placeholder="User Name" required /> <br />
+            <i class="fa-solid fa-user"></i>
+          </div>
+          <div
+            class="w-[95%] m-5 p-5 bg-white rounded-lg font-nono flex flex-row items-center justify-between"
+          >
+            <label for="email">Email ID:</label>
+            <input type="email" placeholder="abcuser@company.com" required /> <br />
+            <i class="fa-solid fa-at"></i>
+          </div>
+        </fieldset>
+
+        <fieldset class="border border-gray-500 p-4 rounded-lg mb-6">
+          <legend class="text-white font-semibold px-2">Client's Info:</legend>
+          <div
+            class="w-[95%] m-5 p-5 bg-white rounded-lg font-nono flex flex-row items-center justify-between"
+          >
+            <label for="clientCompany">Client Company:</label>
+            <input type="text" id="clientCompany" placeholder="Client Company:" /> <br />
+            <i class="fa-solid fa-building"></i>
+          </div>
+          <div
+            class="w-[95%] m-5 p-5 bg-white rounded-lg font-nono flex flex-row items-center justify-between"
+          >
+            <label for="reciverName">Reciver Name:</label>
+            <input type="text" id="reciverName" placeholder="Reciver Name" required /> <br />
+            <i class="fa-solid fa-user-tie"></i>
+          </div>
+          <div
+            class="w-[95%] m-5 p-5 bg-white rounded-lg font-nono flex flex-row items-center justify-between"
+          >
+            <label for="clientEmail">Client's Email ID:</label>
+            <input type="email" placeholder="clientEmail" required /> <br />
+            <i class="fa-solid fa-at"></i>
+          </div>
+        </fieldset>
+
+        <fieldset class="border border-gray-500 p-4 rounded-lg mb-6">
+          <legend class="text-white font-semibold px-2">Region & Date</legend>
+          <div
+            class="w-[95%] m-5 p-5 bg-white rounded-lg font-nono flex flex-row items-center justify-between"
+          >
+            <label for="date">Date:</label>
+            <input type="date" required /> <br />
+            <i class="fa-solid fa-calendar-day"></i>
+          </div>
+          <div
+            class="w-[95%] m-5 p-5 bg-white rounded-lg font-nono flex flex-row items-center justify-between"
+          >
+            <label for="country">Country</label>
+            <select id="country-select" class="">
+              <option value="default">Select One</option>
+            </select>
+            <i class="fa-solid fa-globe"></i>
+          </div>
+          <div
+            class="w-[95%] m-5 p-5 bg-white rounded-lg font-nono flex flex-row items-center justify-between"
+          >
+            <label for="CurrencySelect">Select Currency</label>
+            <select name="" id="CurrencyOption">
+              <option value="BDT">BDT</option>
+              <option value="USD">USD</option>
+              <option value="YUAN">YUAN</option>
+              <option value="INR">INR</option>
+            </select>
+            <i class="fa-solid fa-money-bill-wave"></i>
+          </div>
+        </fieldset>
+
+        <fieldset class="border border-gray-500 p-4 rounded-lg mb-6">
+          <legend class="text-white font-semibold px-2">Item Description</legend>
+          <div
+            class="w-[95%] m-5 p-5 bg-white rounded-lg font-nono flex flex-row items-center justify-between"
+          >
+            <label for="productList">Product List:</label>
+            <select name="allProduct" id="ourProducts" required>
+              <option value="default">Select One</option>
+              <optgroup label="Fabrics"></optgroup>
+              <optgroup label="Accessories & Trims"></optgroup>
+              <optgroup label="Finished Goods & CMT"></optgroup>
+            </select>
+            <i class="fa-brands fa-product-hunt"></i>
+          </div>
+          <div
+            class="w-[95%] m-5 p-5 bg-white rounded-lg font-nono flex flex-row items-center justify-between"
+          >
+            <label for="quantuty">Quantity</label>
+            <input type="number" name="" id="" placeholder="Quantuty" required /> <br />
+            <i class="fa-brands fa-centercode"></i>
+          </div>
+          <div
+            class="w-[95%] m-5 p-5 bg-white rounded-lg font-nono flex flex-row items-center justify-between"
+          >
+            <label for="unitePrice">unit Price:</label>
+            <input type="number" placeholder="Unite Price" required /> <br />
+            <i class="fa-solid fa-tag"></i>
+          </div>
+          <div
+            class="w-[95%] m-5 p-5 bg-white rounded-lg font-nono flex flex-row items-center justify-between"
+          >
+            <label for="totalPrice">Total Price:</label>
+            <input type="number" name="" id="totalPrice" readonly /> <br />
+            <i class="fa-solid fa-tags"></i>
+          </div>
+        </fieldset>
+
+        <fieldset class="border border-gray-500 p-4 rounded-lg mb-6">
+          <legend class="text-white font-semibold px-2">Invoice Summary</legend>
+          <div
+            class="w-[95%] m-5 p-5 bg-white rounded-lg font-nono flex flex-col items-center justify-between"
+          >
+            <label for="productCheck">Products</label>
+
+            <table class="table-with-footer">
+              <thead>
+                <tr>
+                  <th scope="col">Prodict List</th>
+                  <th scope="col" class="col-number">Unit</th>
+                  <th scope="col" class="col-number">Price</th>
+                  <th scope="col" class="col-number">Total Price</th>
+                </tr>
+              </thead>
+              <tfoot>
+                <tr>
+                  <!-- Use colspan to span across multiple columns -->
+                  <td colspan="3">Total Expenses</td>
+                  <td class="col-number">$5,108.50</td>
+                </tr>
+              </tfoot>
+              <tbody>
+                <tr>
+                  <td>Office Rent</td>
+                  <td class="col-number">$2,500.00</td>
+                  <td class="col-number">$250.00</td>
+                  <td class="col-number">$2,750.00</td>
+                </tr>
+                <tr>
+                  <td>Software Subscriptions</td>
+                  <td class="col-number">$850.00</td>
+                  <td class="col-number">$85.00</td>
+                  <td class="col-number">$935.00</td>
+                </tr>
+                <tr>
+                  <td>Utilities (Power/Internet)</td>
+                  <td class="col-number">$425.00</td>
+                  <td class="col-number">$42.50</td>
+                  <td class="col-number">$467.50</td>
+                </tr>
+                <tr>
+                  <td>Office Supplies</td>
+                  <td class="col-number">$860.00</td>
+                  <td class="col-number">$95.00</td>
+                  <td class="col-number">$955.00</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div
+            class="w-[95%] m-5 p-5 bg-white rounded-lg font-nono flex flex-row items-center justify-between"
+          >
+            <label for="flatDiscount">Flat Discount</label>
+            <input type="number" id="flatDiscount" placeholder="Discount in %" /> <br />
+            <i class="fa-solid fa-percent"></i>
+          </div>
+          <div
+            class="w-[95%] m-5 p-5 bg-white rounded-lg font-nono flex flex-row items-center justify-between"
+          >
+            <label for="grandTotal">Grand Total </label>
+            <input type="number" id="grandTotal" readonly /> <br />
+            <i class="fa-brands fa-cash-app"></i>
+          </div>
+          <div class="flex items-center justify-end gap-4 mt-6">
+            <!-- Clear / Reset Button -->
+            <button
+              type="reset"
+              class="flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-gray-700 bg-gray-200 rounded-lg hover:bg-gray-300 transition-colors duration-200 cursor-pointer"
+            >
+              <i class="fa-solid fa-eraser"></i>
+              Clear
+            </button>
+
+            <!-- Submit Button -->
+            <button
+              type="submit"
+              class="flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-white bg-blue-600 rounded-lg hover:bg-blue-700 transition-colors duration-200 shadow-md hover:shadow-lg cursor-pointer"
+            >
+              <i class="fa-solid fa-paper-plane"></i>
+              Submit
+            </button>
+          </div>
+        </fieldset>
+      </form>
+
+      <div class="priview hidden"></div>
+    </main>
+    <footer></footer>
+
+    <script src="./app.js"></script>
+    <script src="./assets/fontawesome-free-7.2.0-web/all.min.js"></script>
+  </body>
+</html>
+
+<!-- npx @tailwindcss/cli -i ./src/input.css -o ./output.css --watch -->

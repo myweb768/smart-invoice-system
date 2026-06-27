@@ -1,0 +1,59 @@
+
+
+/* From Uiverse.io by ercnersoy */ 
+input {
+ border: none;
+ padding: 1rem;
+ border-radius: 1rem;
+ background: #e8e8e8;
+box-shadow: 0px 1px 21px 3px rgba(230,230,230,0.75);
+-webkit-box-shadow: 0px 1px 21px 3px rgba(230,230,230,0.75);
+-moz-box-shadow: 0px 1px 21px 3px rgba(230,230,230,0.75);
+ transition: 0.3s;
+}
+
+input:focus {
+ outline-color: #e8e8e8;
+ background: #e8e8e8;
+ box-shadow: inset 20px 20px 60px #c5c5c5,
+		inset -20px -20px 60px #ffffff;
+ transition: 0.3s;
+}
+
+
+.table-with-footer {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: sans-serif;
+}
+
+.table-with-footer caption {
+    caption-side: top;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-align: left;
+    padding-bottom: 10px;
+}
+
+.table-with-footer th,
+.table-with-footer td {
+    border: 1px solid #ccc;
+    padding: 10px 12px;
+    text-align: left;
+}
+
+.table-with-footer thead th {
+    background-color: #e9ecef;
+}
+
+/* Specific styling for the footer */
+.table-with-footer tfoot {
+    background-color: #f8f9fa;
+    font-weight: bold;
+    color: #333;
+}
+
+/* For financial data, right-aligning numbers is common */
+.table-with-footer .col-number {
+    text-align: right;
+}
